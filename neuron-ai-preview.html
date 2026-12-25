@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d18">
+<title>NEURON AI — Founded by Azim Ashraf</title>
+<style>
+:root{--bg:#090d18;--panel:#111827;--panel2:#151f31;--line:#26344b;--text:#eef4ff;--muted:#9aa9c0;--accent:#7c8cff;--accent2:#45d6c5}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#1b2850 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Segoe UI,Arial,sans-serif;min-height:100vh}
+button,textarea{font:inherit}.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}.side{background:#0b1120;border-right:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px;letter-spacing:.5px}.logo{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#08101c;font-size:21px;font-weight:900;box-shadow:0 8px 30px #6677ff55}.new{border:1px solid #4657a0;background:#202b4c;color:white;border-radius:12px;padding:12px;text-align:left;cursor:pointer}.navlabel{font-size:11px;color:#71819b;text-transform:uppercase;letter-spacing:1.4px;margin:4px 8px}.navitem{padding:10px 11px;border-radius:10px;color:#bdc9dc;display:flex;gap:10px;align-items:center}.navitem.active{background:#1a2540;color:white}.sidebottom{margin-top:auto;color:#7888a2;font-size:12px}.main{display:flex;flex-direction:column;min-width:0}.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px}.top small{color:var(--muted)}.pill{border:1px solid #315c60;color:#8ee7d8;background:#102a2b;padding:6px 11px;border-radius:30px;font-size:12px}.content{width:min(900px,100%);margin:0 auto;padding:54px 26px 28px;flex:1}.hero{text-align:center;margin:12px auto 36px}.orb{width:68px;height:68px;margin:0 auto 18px;border-radius:23px;background:linear-gradient(135deg,#7c8cff,#45d6c5);display:grid;place-items:center;color:#08101c;font-size:34px;box-shadow:0 12px 50px #6576ff44}.hero h1{font-size:clamp(34px,6vw,54px);line-height:1.1;margin:0 0 12px;letter-spacing:-1.5px}.gradient{background:linear-gradient(90deg,#aab5ff,#68e4d1);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);margin:0}.founder{position:relative;overflow:hidden;text-align:center;margin:0 auto 30px;padding:25px 18px 23px;border:1px solid #5364a0;border-radius:22px;background:linear-gradient(120deg,#141d37,#20264b 52%,#102b35);box-shadow:0 18px 60px #5364ff20}.founder:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#7b8cff20;filter:blur(35px);top:-120px;left:calc(50% - 110px)}.founder-label{position:relative;color:#9eacd0;font-size:12px;font-weight:800;letter-spacing:4px;text-transform:uppercase}.founder-name{position:relative;margin:8px 0 3px;font-size:clamp(34px,7vw,64px);line-height:1.03;font-weight:950;letter-spacing:1px;background:linear-gradient(90deg,#fff,#aeb8ff 48%,#68ead7);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 8px 38px #8191ff20}.founder-role{position:relative;color:#dce5ff;font-size:clamp(13px,2vw,17px);font-weight:800;letter-spacing:3px}.founder-sub{position:relative;color:#98a8c6;font-size:12px;margin-top:10px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin:0 auto 26px}.tile{border:1px solid var(--line);background:linear-gradient(145deg,#151f31,#101827);border-radius:16px;padding:17px;text-align:left;cursor:pointer;color:var(--text);transition:.2s}.tile:hover{border-color:#7788ff;transform:translateY(-2px)}.tile b{display:block;margin:7px 0 3px}.tile span{font-size:13px;color:var(--muted)}.ico{font-size:21px}.chat{border:1px solid #34415a;background:#101827;border-radius:18px;padding:12px;box-shadow:0 18px 60px #0005}.messages{max-height:330px;overflow:auto;padding:8px 6px}.msg{padding:12px 14px;border-radius:13px;margin:8px 0;max-width:88%;white-space:pre-wrap}.bot{background:#1b2941;border:1px solid #2c3c59}.user{background:#344078;margin-left:auto}.composer{display:flex;gap:10px;align-items:end;border-top:1px solid var(--line);padding:12px 4px 2px}.composer textarea{resize:vertical;min-height:48px;max-height:130px;flex:1;background:#0b1220;border:1px solid #2c3a52;border-radius:12px;color:white;padding:13px;outline:none}.composer textarea:focus{border-color:#8794ff}.send{background:linear-gradient(135deg,#8794ff,#55d9ca);border:0;border-radius:12px;padding:13px 17px;color:#07111c;font-weight:800;cursor:pointer}.hint{text-align:center;color:#71819b;font-size:11px;margin-top:12px}.footer{padding:14px 25px;text-align:center;color:#65748d;font-size:11px}
+@media(max-width:700px){.app{grid-template-columns:1fr}.side{display:none}.top{padding:0 18px;height:62px}.content{padding:35px 16px 20px}.grid{gap:9px}.tile{padding:13px}.hero{margin-bottom:26px}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+ <div class="brand"><div class="logo">N</div> NEURON AI</div>
+ <button class="new" id="newChat">＋ &nbsp; New chat</button>
+ <div><div class="navlabel">Workspace</div><div class="navitem active">✧ &nbsp; AI Assistant</div><div class="navitem">▧ &nbsp; AI Tools</div><div class="navitem">◷ &nbsp; Recent chats</div></div>
+ <div><div class="navlabel">Explore</div><div class="navitem">✍ &nbsp; Writing help</div><div class="navitem">▤ &nbsp; Study helper</div><div class="navitem">⌘ &nbsp; Coding help</div></div>
+ <div class="sidebottom">NEURON AI · Preview build<br>Built for curious minds.</div>
+</aside>
+<main class="main">
+ <header class="top"><div><b>AI Workspace</b><br><small>Your ideas, powered by intelligence.</small></div><span class="pill">● Free preview</span></header>
+ <section class="content">
+  <div class="hero"><div class="orb">N</div><h1>Meet <span class="gradient">NEURON AI</span></h1><p>One place to ask, create, learn and explore.</p></div>
+  <section class="founder" aria-label="Website founder">
+    <div class="founder-label">Founder of NEURON AI</div>
+    <div class="founder-name">AZIM ASHRAF</div>
+    <div class="founder-role">FOUNDER · NEURON AI</div>
+    <div class="founder-sub">Built with vision. Designed for what's next.</div>
+  </section>
+  <div class="grid">
+   <button class="tile" data-prompt="Help me understand a difficult topic in simple words."><div class="ico">🧠</div><b>Learn anything</b><span>Understand topics step by step</span></button>
+   <button class="tile" data-prompt="Help me write a clear and engaging piece of writing."><div class="ico">✍️</div><b>Write anything</b><span>Ideas, emails and content drafts</span></button>
+   <button class="tile" data-prompt="Help me plan and debug a coding project."><div class="ico">💻</div><b>Code assistant</b><span>Explain code and solve errors</span></button>
+   <button class="tile" data-prompt="Help me brainstorm creative ideas for a project."><div class="ico">✨</div><b>Creative ideas</b><span>Brainstorm and make a plan</span></button>
+  </div>
+  <div class="chat">
+   <div class="messages" id="messages"><div class="msg bot">Hello! I'm NEURON AI. 👋<br><br>This is your first website preview. Try asking me something below. The chat currently uses demo replies; connect an AI service to enable real AI answers.</div></div>
+   <div class="composer"><textarea id="prompt" rows="1" placeholder="Message NEURON AI..."></textarea><button class="send" id="send">Send ➤</button></div>
+  </div>
+  <div class="hint">Demo preview · Don't enter private information.</div>
+ </section>
+ <footer class="footer">NEURON AI · A simple beginning to something intelligent.</footer>
+</main>
+</div>
+<script>
+const messages=document.getElementById('messages'),input=document.getElementById('prompt');
+function add(text,who){const el=document.createElement('div');el.className='msg '+who;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight}
+function reply(q){const s=q.toLowerCase();if(/hello|hi|hey/.test(s))return 'Hi! Welcome to NEURON AI. What would you like to explore today?';if(/website|html|css|javascript|code|coding/.test(s))return 'I can help you plan and understand web development. This preview is not connected to a live AI model yet, so real AI answers will become available after we connect a free-tier AI provider.';if(/study|exam|homework|learn/.test(s))return 'Let’s break your topic into small, easy steps. Tell me the subject and the exact topic you want to understand.';return 'Thanks for your message! This is a demo response because the AI engine has not been connected yet. The website interface is ready for the next step: adding a secure AI backend.'}
+function send(){const q=input.value.trim();if(!q)return;add(q,'user');input.value='';setTimeout(()=>add(reply(q),'bot'),350)}
+document.getElementById('send').addEventListener('click',send);input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}});
+document.getElementById('newChat').addEventListener('click',()=>{messages.innerHTML='';add('New chat started. What would you like to work on?','bot')});
+document.querySelectorAll('[data-prompt]').forEach(b=>b.addEventListener('click',()=>{input.value=b.dataset.prompt;input.focus()}));
+</script>
+</body></html>
